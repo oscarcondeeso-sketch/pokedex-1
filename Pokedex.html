@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pokedex</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    <header class="pokedex-header">
+      <h1>Pokedex</h1>
+      <form class="pokedex-search" id="search-form">
+        <label for="search-input">Buscar Pokémon</label>
+        <input
+          type="text"
+          id="search-input"
+          name="search"
+          placeholder="Nombre o ID"
+          autocomplete="off"
+        />
+        <button type="submit">Buscar</button>
+      </form>
+    </header>
+
+    <main class="pokedex-main">
+      <section class="pokemon-detail" aria-label="Detalle del Pokémon">
+        <div class="pokemon-basic-info">
+          <h2 id="pokemon-name">Nombre</h2>
+          <p id="pokemon-id">#000</p>
+        </div>
+
+        <div class="pokemon-image-wrapper">
+          <img id="pokemon-image" src="" alt="Imagen del Pokémon" />
+        </div>
+
+        <div class="pokemon-types">
+          <h3>Tipos</h3>
+          <ul id="pokemon-types-list">
+            <!-- <li>Fuego</li> etc, se rellenará con JS -->
+          </ul>
+        </div>
+
+        <div class="pokemon-stats">
+          <h3>Estadísticas</h3>
+          <ul id="pokemon-stats-list"></ul>
+        </div>
+      </section>
+
+      <section class="pokemon-list-section" aria-label="Lista de Pokémon">
+        <h2>Lista</h2>
+        <div class="pokemon-list" id="pokemon-list"></div>
+        <nav class="pokedex-pagination" aria-label="Paginación">
+          <button id="prev-page" type="button">Anterior</button>
+          <span id="page-info">Página 1</span>
+          <button id="next-page" type="button">Siguiente</button>
+        </nav>
+      </section>
+    </main>
+
+    <footer class="pokedex-footer">
+      <p>Pokedex simple hecha en HTML. Próximamente CSS y JS.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
