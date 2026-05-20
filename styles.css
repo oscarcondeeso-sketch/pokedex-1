@@ -10,3 +10,29 @@ main {
   background: #efeaf7;
   border-radius: 0.5rem;
 }
+#app {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1.5rem;
+}
+.pokemon-card {
+  background: white;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+.pokemon-card:hover {
+  transform: scale(1.05);
+}
+.pokemon-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+.pokemon-card h3 {
+  margin: 0.5rem 0 0 0;
+  color: #5e2a8c;
+  font-size: 0.9rem;
+}
