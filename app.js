@@ -16,6 +16,21 @@ async function getFirstPokemon(limit) {
       };
     }),
   );
+  const selectTipo = document.getElementById("filtro-tipo");
+
+  selectTipo.addEventListener("change", (event) => {
+    const tipoSeleccionado = event.target.value;
+
+    let pokemonsFiltrados = pokemons;
+
+    if (tipoSeleccionado !== "") {
+      pokemonsFiltrados = pokemons.filter((pokemon) =>
+        pokemon.types.includes(tipoSeleccionado),
+      );
+    }
+
+    pintarPokemons(pokemonsFiltrados);
+  });
 }
 
 function renderCard(pokemon) {
