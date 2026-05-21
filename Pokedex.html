@@ -60,6 +60,29 @@
       </section>
     </main>
 
+    <div id="detalle" class="detalle-overlay hidden" aria-hidden="true">
+      <div class="detalle-panel" role="dialog" aria-modal="true" aria-labelledby="detalle-title" tabindex="-1">
+        <button class="detalle-close" type="button" aria-label="Cerrar detalle">×</button>
+        <h2 id="detalle-title">Detalle del Pokémon</h2>
+        <div class="detalle-header">
+          <p id="detalle-name">Nombre</p>
+          <p id="detalle-id"></p>
+        </div>
+        <div class="detalle-section">
+          <h3>Tipos</h3>
+          <ul id="detalle-types"></ul>
+        </div>
+        <div class="detalle-section">
+          <h3>Estadísticas</h3>
+          <ul id="detalle-stats"></ul>
+        </div>
+        <div class="detalle-section">
+          <h3>Cadena evolutiva</h3>
+          <ul id="detalle-evolution"></ul>
+        </div>
+      </div>
+    </div>
+
     <footer class="pokedex-footer">
       <p>Pokedex simple hecha en HTML. Próximamente CSS y JS.</p>
     </footer>
